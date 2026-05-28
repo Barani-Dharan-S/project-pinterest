@@ -1,0 +1,53 @@
+# Backend
+pinterest-backend/target/
+pinterest-backend/.mvn/
+pinterest-backend/*.log
+pinterest-backend/.classpath
+pinterest-backend/.project
+pinterest-backend/.settings/
+pinterest-backend/*.iml
+
+# Frontend
+pinterest-frontend/node_modules/
+pinterest-frontend/dist/
+pinterest-frontend/.env.local
+pinterest-frontend/*.log
+pinterest-frontend/.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+Thumbs.db
+.DS_Store
+*.log
+
+# Build
+dist/
+build/
+.cache/
+
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Misc
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
